@@ -1,6 +1,6 @@
 # Existing code calculating total_mb
 total_gb = total_mb / 1024
-print(f"Estimated Storage (GB): {total_gb:.2f} GB")
+print(f"Estimated Storage (GB): {total_gb:.1f} GB")
 
 
 #every task has its own variables - tho they may appear similar but they are isolated to their task
