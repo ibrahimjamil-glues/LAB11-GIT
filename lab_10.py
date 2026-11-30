@@ -5,16 +5,6 @@ print("TASK1")
 print("-------------------------------------------------------------------------")
 print("welcome to CS-117 python lab")
 print("programs follow precise instructions")
-#given pseudo code:
-
-#START
-#INPUT number_of_files
-#INPUT average_size_mb
-#COMPUTE total_mb = number_of_files * average_size_mb
-#COMPUTE total_gb = total_mb / 1024
-#OUTPUT total_mb
-#OUTPUT total_gb
-#END
 
 #converting the given pseudocode into code
 number_of_files = int(input("enter the number of files: "))
